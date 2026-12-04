@@ -30,6 +30,9 @@
       "managed",
       "user"
     ],
+    "attributionProjectPolicy": [
+      "managed"
+    ],
     "autoConnectIde": [],
     "autoContinueAtUsageLimit": [
       "managed",
@@ -88,10 +91,22 @@
     "disableDesktopLocalSessions": [
       "managed"
     ],
+    "disableDirectMcpSkills": [
+      "managed"
+    ],
     "disableMobileSimulatorTools": [
       "managed"
     ],
+    "disableRemotePreviewScripts": [
+      "managed"
+    ],
     "disableSideloadFlags": [
+      "managed"
+    ],
+    "disableWindowsBashCommandSplit": [
+      "managed"
+    ],
+    "enforceAnthropicSignIn": [
       "managed"
     ],
     "externalEditorContext": [],
