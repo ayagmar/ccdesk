@@ -10,6 +10,7 @@
   "SessionEnd",
   "Stop",
   "StopFailure",
+  "Interrupt",
   "SubagentStart",
   "SubagentStop",
   "PreCompact",
@@ -31,5 +32,6 @@
   "CwdChanged",
   "FileChanged",
   "DirectoryAdded",
-  "MessageDisplay"
+  "MessageDisplay",
+  "PreSkillShellCommand"
 ]

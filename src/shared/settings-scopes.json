@@ -7,6 +7,9 @@
     "allowClaudeInChromeWithManagedMcp": [
       "managed"
     ],
+    "allowedAdminConsoleOrgUUIDs": [
+      "managed"
+    ],
     "allowedChannelPlugins": [
       "managed"
     ],
@@ -29,6 +32,9 @@
     "appendPlugins": [
       "managed",
       "user"
+    ],
+    "attributionProjectPolicy": [
+      "managed"
     ],
     "autoConnectIde": [],
     "autoContinueAtUsageLimit": [
@@ -88,10 +94,22 @@
     "disableDesktopLocalSessions": [
       "managed"
     ],
+    "disableDirectMcpSkills": [
+      "managed"
+    ],
     "disableMobileSimulatorTools": [
       "managed"
     ],
+    "disableRemotePreviewScripts": [
+      "managed"
+    ],
     "disableSideloadFlags": [
+      "managed"
+    ],
+    "disableWindowsBashCommandSplit": [
+      "managed"
+    ],
+    "enforceAnthropicSignIn": [
       "managed"
     ],
     "externalEditorContext": [],
